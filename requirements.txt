@@ -1,0 +1,4 @@
+# Core GUI, charts, and image libraries for SmartSchedule
+customtkinter==6.0.0
+matplotlib==3.11.2
+pillow==13.0.0
